@@ -1,27 +1,71 @@
-# 📊 MISUO – Data Analysis with Excel
+# 📊 MISUO – Sales Analysis Dashboard (Excel)
+
+An Excel data-analysis project for **MISUO**, a furniture retailer. Raw order data is cleaned and restructured, summarised with pivot tables, and presented as a one-page sales dashboard.
+
+![MISUO sales dashboard](images/dashboard.png)
 
 ## 📌 Project Overview
 
-MISUO is a data analysis project developed using Microsoft Excel. It demonstrates practical work with spreadsheet data and data organization.
+The workbook takes a raw order export and turns it into a decision-ready report inside Excel: the data is cleaned and extended with calculated columns, the numbers are summarised with pivot tables, and the results are presented on a single dashboard page with KPI cards, charts and slicers.
 
-## 🛠️ Tools & Technologies
+Everything is built with native Excel features (pivot tables, pivot charts, slicers, conditional formatting) — no add-ins and no macros, so the file opens and works anywhere Excel does.
 
-- Microsoft Excel
-- Data Analysis
-- Spreadsheet Management
+## 🧩 Workbook Structure
 
-## 📁 Project Files
+| Sheet | What it contains |
+|---|---|
+| `البيانات` | Raw order export — 126 order rows across 21 columns (customer, address, mobile, sales platform, item, size, colours, product, selling price, payment method, order date, expected and actual delivery dates, delivery owner, status). |
+| `البيانات (2)` | The cleaned working table (82 rows, 22 columns). Adds the columns the analysis needs: customer type (individual / company), item category, brand, quantity, expected vs. actual delivery duration, and an on-time-delivery flag. |
+| `Sheet4` | The pivot tables behind the dashboard: total sales, order count, average selling price, sales by platform, orders by area, individuals vs. companies, delivery status, on-time deliveries. |
+| `Dashboard` | The one-page dashboard: three KPI cards, three charts and interactive slicers. |
+| `الارشادات` | The brief the workbook was built against: the objective and the list of KPIs the dashboard had to cover. |
 
-- `MISUO_Data_Analysis.xlsx` – Main Excel project file.
+## 📈 The Dashboard
 
-## 🎯 Project Objectives
+KPI cards shown on the dashboard:
 
-- Organize and manage data using Excel.
-- Practice spreadsheet-based data analysis.
-- Develop practical Excel skills.
+| KPI | Value |
+|---|---:|
+| Total Sales | 1,000,637 |
+| Total Orders | 97 |
+| Average Selling Price | 10,316 |
+
+Charts:
+
+- **Sales by Platform** — order volume per sales platform (Homezmart, Oscar Rent, El-Sweis, Kemet, Facebook and others).
+- **Orders by Area** — orders per city / area: 6th of October, Maadi, New Cairo, Nasr City, Abbassia, El Shorouk, Suez, the Fifth Settlement and the company warehouses.
+- **Total Numbers of Persons and Companies** — the split between individual customers and corporate accounts.
+
+Slicers sit on the dashboard so the whole page can be filtered by platform, customer type and delivery status without touching the pivot tables.
+
+## 🎯 Questions the Analysis Answers
+
+- Which sales platform brings in the most orders?
+- Which areas and cities order the most?
+- How do individual customers compare with corporate accounts?
+- Which products, categories and colours sell best?
+- How many orders were delivered on time, how many are still in manufacturing, and how many were cancelled?
+- What is the average selling price, and how does it move across platforms?
+
+## ▶️ How to Open
+
+1. Download [`MISUO_Data_Analysis.xlsx`](MISUO_Data_Analysis.xlsx).
+2. Open it in Microsoft Excel (2016 or later, or Microsoft 365). Slicers need Excel 2010 or later.
+3. Go to the `Dashboard` sheet and use the slicers to filter the page.
+4. LibreOffice Calc and Google Sheets open the file, but they render Excel slicers as placeholder boxes — use Excel to see the dashboard as designed.
+
+## ⚠️ Notes on the Data
+
+- The workbook is in Arabic (right-to-left), including the sheet names and column headers.
+- Some cells read `غير معرف` ("unknown") for brand or size, and `غير محدد` ("not set") for expected or actual delivery dates. Those rows are kept and counted rather than dropped, so the pivot totals include them.
+- Dates were entered in more than one format in the raw sheet (for example `27\7\2024` and `7/27/2024`); the cleaned sheet normalises them to real Excel dates.
 
 ## 👨‍💻 Author
 
 **Mohamed Nady Mousa**
 
 [GitHub](https://github.com/MohamedNady235) | [LinkedIn](https://www.linkedin.com/in/mohamed-nady-36449b381/)
+
+## 📄 License
+
+MIT — see [LICENSE](LICENSE).
