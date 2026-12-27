@@ -22,13 +22,15 @@ Everything is built with native Excel features (pivot tables, pivot charts, slic
 
 ## 📈 The Dashboard
 
-KPI cards shown on the dashboard:
+KPI cards shown on the dashboard, over the 82-row cleaned table:
 
 | KPI | Value |
 |---|---:|
-| Total Sales | 1,000,637 |
-| Total Orders | 97 |
-| Average Selling Price | 10,316 |
+| Total Sales | 882,709 |
+| Total Orders | 82 |
+| Average Selling Price | 10,765 |
+
+The screenshot above was captured before the last 15 rows came out of the cleaned table, so its cards still read 97 orders and 1,000,637 in total sales. Refreshing the pivot tables (`Data → Refresh All`) brings the cards to the figures above.
 
 Charts:
 
