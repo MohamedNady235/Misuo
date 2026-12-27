@@ -15,7 +15,7 @@ Everything is built with native Excel features (pivot tables, pivot charts, slic
 | Sheet | What it contains |
 |---|---|
 | `البيانات` | Raw order export — 126 order rows across 21 columns (customer, address, mobile, sales platform, item, size, colours, product, selling price, payment method, order date, expected and actual delivery dates, delivery owner, status). |
-| `البيانات (2)` | The cleaned working table (82 rows, 22 columns). Adds the columns the analysis needs: customer type (individual / company), item category, brand, quantity, expected vs. actual delivery duration, and an on-time-delivery flag. |
+| `البيانات (2)` | The cleaned working table (82 rows, 23 columns). Adds the columns the analysis needs: customer type (individual / company), item category, brand, quantity, expected vs. actual delivery duration, an on-time-delivery flag, and the delivery region each order falls into. |
 | `Sheet4` | The pivot tables behind the dashboard: total sales, order count, average selling price, sales by platform, orders by area, individuals vs. companies, delivery status, on-time deliveries. |
 | `Dashboard` | The one-page dashboard: three KPI cards, three charts and interactive slicers. |
 | `الارشادات` | The brief the workbook was built against: the objective and the list of KPIs the dashboard had to cover. |
@@ -35,7 +35,7 @@ The workbook, its pivot tables and the screenshot above are all built on that 82
 Charts:
 
 - **Sales by Platform** — order volume per sales platform (Homezmart, Oscar Rent, El-Sweis, Kemet, Facebook and others).
-- **Orders by Area** — orders per city / area: 6th of October, Maadi, New Cairo, Nasr City, Abbassia, El Shorouk, Suez, the Fifth Settlement and the company warehouses.
+- **Orders by Area** — every one of the 82 orders grouped into a delivery region: Greater Cairo (20), New Cairo and the new cities (19), 6th of October and Sheikh Zayed (16), the company warehouses (9), unknown area (5), Suez (4), Alexandria (3), the North Coast and Ain Sokhna (3), the Red Sea (2) and Upper Egypt (1).
 - **Total Numbers of Persons and Companies** — the split between individual customers and corporate accounts.
 
 Slicers sit on the dashboard so the whole page can be filtered by platform, customer type and delivery status without touching the pivot tables.
