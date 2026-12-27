@@ -38,7 +38,7 @@ Charts:
 - **Orders by Area** — every one of the 82 orders grouped into a delivery region: Greater Cairo (20), New Cairo and the new cities (19), 6th of October and Sheikh Zayed (16), the company warehouses (9), unknown area (5), Suez (4), Alexandria (3), the North Coast and Ain Sokhna (3), the Red Sea (2) and Upper Egypt (1).
 - **Total Numbers of Persons and Companies** — the split between individual customers and corporate accounts.
 
-Slicers sit on the dashboard so the whole page can be filtered by platform, customer type and delivery status without touching the pivot tables.
+Two slicers sit on the dashboard, customer type (`نوع العميل`) and payment method (`طريقه الدفع`), so the sales, average-price and individuals-vs-companies figures can be filtered without touching the pivot tables.
 
 ## 🎯 Questions the Analysis Answers
 
