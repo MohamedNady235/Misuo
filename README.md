@@ -30,7 +30,7 @@ KPI cards shown on the dashboard, over the 82-row cleaned table:
 | Total Orders | 82 |
 | Average Selling Price | 10,765 |
 
-The screenshot above was captured before the last 15 rows came out of the cleaned table, so its cards still read 97 orders and 1,000,637 in total sales. Refreshing the pivot tables (`Data → Refresh All`) brings the cards to the figures above.
+The screenshot above was captured before the last 15 rows came out of the cleaned table, so its cards still read 97 orders and 1,000,637 in total sales. The pivot tables behind them refresh to the figures above.
 
 Charts:
 
